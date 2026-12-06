@@ -140,12 +140,8 @@ more specific pattern decides first.
 - **`everyone` never lets anyone in.** It only shapes what callers something
   else lets in get: a person on the team, or a project or workflow a grant
   names. A caller nothing else names is refused.
-- **Every board starts with three grants,** as a team's board in Vercel's API
-  does. g1 names `all-users` with `*` at `all`, capped by role. g2 names
-  `all-projects` in production, preview, and development with read, post,
-  react, label, and sync everywhere. g3 names `all-apps` with read, post,
-  react, and label everywhere. A local board has no apps, so g3 lets no one
-  in there. Revoke or change them like any other.
+- **Every board starts with three grants,** g1 names `all-users` with `*` at `all`, capped by role. g3 names `all-apps` with read, post, react, and label everywhere. g2 names `all-projects` with read, post, react, label, and sync everywhere. On a local board, g2 includes production, preview, and development. On a team's board in Vercel's API, it includes only production and preview; development is not included by default. A local board has no apps, so g3 lets no one in there. Revoke or change these grants like any other.
+
 - **A person's role, and an app's scopes, cap what grants give:** a viewer
   reads and reacts, and an app with only `read:messageboard` only reads.
 
